@@ -1,0 +1,63 @@
+body {
+    background-color: rgb(135, 141, 211);
+    font-family: Arial,
+}
+
+body {
+    color: rgb(0, 0, 0);
+    text-align: center;
+}
+
+.book {
+    background-color: white;
+    padding: 20px;
+    margin: 15px;
+    border-radius: 12px;
+    box-shadow: 0 0 8px lightgray;
+    width: 250px;
+}
+h1 {
+    background-color: darkblue;
+    color: white;
+    font-size: 35px;
+    padding: 25px;
+    border-radius: 10px;
+    margin: 20px;
+}
+
+h1 + p {
+    color: #555;
+    font-size: 40px;
+}
+h2 {
+    color: darkblue;
+    font-size: 28px;
+    margin-bottom: 40px;
+}
+
+section {
+    padding: 40px;
+    margin: 30px;
+}
+nav a:hover {
+    color: rgb(85, 255, 0);
+}
+
+.book:hover {
+    transform: scale(1.03);
+    transition: 0.3s;
+}
+.book img {
+    width: 200px !important;
+    height: 180px !important;
+    object-fit: contain;
+    display: block;
+    margin: auto;
+}
+footer {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    margin-top: 30px;
+    text-align: center;
+}
